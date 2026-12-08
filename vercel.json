@@ -6,6 +6,12 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "overload.odjhey.com" }],
+      "destination": "/support/",
+      "permanent": false
+    },
+    {
       "source": "/blog/page/:n/",
       "destination": "/blog/",
       "permanent": true
@@ -14,6 +20,18 @@
       "source": "/tags/photography/",
       "destination": "/tags/storytelling/",
       "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/privacy/",
+      "has": [{ "type": "host", "value": "overload.odjhey.com" }],
+      "destination": "/apps/offline-progressive-overload/privacy/"
+    },
+    {
+      "source": "/support/",
+      "has": [{ "type": "host", "value": "overload.odjhey.com" }],
+      "destination": "/apps/offline-progressive-overload/support/"
     }
   ]
 }

@@ -31,4 +31,4 @@ When you open this policy or the support page, your browser sends Vercel, the we
 
 If you email me at [odjhey@gmail.com](mailto:odjhey@gmail.com), I receive your address, message, and any attachments through Gmail. I use them to answer your question and troubleshoot the issue. The correspondence can remain in my inbox after I reply. To request deletion of a support email or attachment, write to me from the address you used and identify the message. You can ask a question without sending your workout log.
 
-[Get help with Offline Progressive Overload](/apps/offline-progressive-overload/support/)
+[Get help with Offline Progressive Overload](../support/)

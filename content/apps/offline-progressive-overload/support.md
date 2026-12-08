@@ -19,4 +19,4 @@ To add just a few exercises to an existing log, use **Settings → Copy exercise
 
 Keep the app installed. In **Settings**, choose **Export raw history** and save the file separately. This preserves the stored history, even when the app can’t read it. Then try **Retry reading history**. If the problem continues, email me with the error message and keep the raw file for recovery.
 
-[Read the privacy policy](/apps/offline-progressive-overload/privacy/)
+[Read the privacy policy](../privacy/)
