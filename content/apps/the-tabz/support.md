@@ -11,6 +11,18 @@ Email me at [odjhey@gmail.com](mailto:odjhey@gmail.com) for help with The Tabz o
 
 Tap the entry, edit it, and choose **Save changes**. If you’ve already shared the tab, share it again. Ask the other person to import the new message into the same workspace. The correction updates the original entry. If you each recorded the same dinner separately, it counts twice.
 
+## Share a tab by link
+
+In versions with **Share link**, open a tab and choose **Share tab**. Check every entry before sending the link. A link includes the whole tab, even if you’re filtering the list. Anyone with the link can read it. If the tab is too large for a link, send the receipt instead.
+
+Open the link to preview the tab in the app or a browser. If the app doesn’t open, copy the full link, including everything after `#`. In The Tabz, open **Import**, paste it, and choose **Preview**. If your version only accepts receipts, choose **Copy receipt** in the browser preview and paste the receipt instead.
+
+## Suggest or review a correction
+
+Open the shared tab, choose the entry you want to correct, and review your changes. Send the proposal link back to the person who shared the tab. Both ledgers stay as they were.
+
+To review a proposal, open it in The Tabz with the original workspace selected. Check who sent it, compare the original and proposed values, then choose **Accept correction** or **Decline**. Accepting updates that entry in your copy. If the entry has changed since you sent it, share the tab again so the other person can check the latest version.
+
 ## Check a balance
 
 To record a payment against a charge, tap **Record payment** and choose the same unit and tab. A 125 PHP payment against a 500 PHP charge leaves 375 PHP outstanding. The app records payments you make elsewhere.

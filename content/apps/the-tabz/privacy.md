@@ -23,6 +23,14 @@ Anyone with a receipt can read it, including the encoded line at the end. It con
 
 Copying a message puts it on the system clipboard. Your device settings may make it available on other devices. The messaging app and people you send it to may keep their own copies.
 
+## Tab links and corrections
+
+A tab link contains a copy of one whole tab as it looked when you shared it. A correction link contains the original entry and the proposed changes. Anyone with the link can read or forward it. Later edits and deleting the app won’t change copies you’ve already sent. A link can’t be revoked.
+
+The ledger details are encoded after the `#` in the address. If the link opens in a browser, the browser requests a preview page from `the-tabz.vercel.app`. Vercel receives the page request and your IP address. The browser reads the details from the link on your device. The preview page sends no entry details to the server.
+
+A browser, clipboard, chat app, or other service you use may keep the entire link. Share it only with people you trust. Check who sent you a proposal. A link doesn’t verify the sender’s identity. Opening it won’t change your ledger. You decide whether to import a tab or accept a correction.
+
 ## Files and backups
 
 **Export all workspaces** saves every workspace, including history and settings, in a readable JSON file where you choose. **Restore from file** reads the file you select. A cloud drive or another service you choose can store or transfer the file under its own policy. Keep exported files private.
