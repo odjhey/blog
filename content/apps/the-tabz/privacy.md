@@ -27,7 +27,7 @@ Copying a message puts it on the system clipboard. Your device settings may make
 
 A tab link contains a copy of one whole tab as it looked when you shared it. A correction link contains the original entry and the proposed changes. Anyone with the link can read or forward it. Later edits and deleting the app won’t change copies you’ve already sent. A link can’t be revoked.
 
-The ledger details are encoded after the `#` in the address. If the link opens in a browser, the browser requests a preview page from `the-tabz.vercel.app`. Vercel receives the page request and your IP address. The browser reads the details from the link on your device. The preview page sends no entry details to the server.
+The ledger details are encoded after the `#` in the address. If the link opens in a browser, the browser requests a preview page from `tabz.houndlings.com`. Vercel receives the page request and your IP address. The browser reads the details from the link on your device. The preview page sends no entry details to the server.
 
 A browser, clipboard, chat app, or other service you use may keep the entire link. Share it only with people you trust. Check who sent you a proposal. A link doesn’t verify the sender’s identity. Opening it won’t change your ledger. You decide whether to import a tab or accept a correction.
 
