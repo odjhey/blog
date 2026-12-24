@@ -13,8 +13,8 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6",
-    "@11ty/eleventy-plugin-rss": "^3.0.0",
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
     "fast-xml-parser": "^5.11.2",
     "gray-matter": "^4.0.3",
     "htmlparser2": "^12.0.0",
